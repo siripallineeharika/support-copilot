@@ -1,0 +1,7 @@
+sentence-transformers
+chromadb
+rank-bm25
+ollama
+pydantic
+python-dotenv
+pytest
