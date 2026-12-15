@@ -1,0 +1,107 @@
+===== FILE: FACT_SHEET.txt =====
+ShopEase RAG Evaluation Answer Key
+Last updated: December 15, 2026
+Part A: Direct Questions (30)
+These questions can be answered directly from a single document section.
+
+Q: How many calendar days do customers have to return electronics? | A: 10 calendar days | SOURCE FILE: refund_policy.md | SECTION: Electronics
+
+Q: What is the return window for clothing? | A: 15 calendar days | SOURCE FILE: refund_policy.md | SECTION: Clothing
+
+Q: What is the return window for home goods? | A: 7 calendar days | SOURCE FILE: refund_policy.md | SECTION: Home Goods
+
+Q: How long does a Gold member have to return clothing? | A: 20 calendar days | SOURCE FILE: refund_policy.md | SECTION: Exceptions and Special Cases
+
+Q: How soon must customers report visible delivery damage? | A: Within 48 hours of receiving the package | SOURCE FILE: refund_policy.md | SECTION: Exceptions and Special Cases
+
+Q: How long do UPI refunds take after approval? | A: 3–5 business days | SOURCE FILE: refund_policy.md | SECTION: Refund Processing Time
+
+Q: How long do COD refunds take after approval? | A: 7–10 business days | SOURCE FILE: refund_policy.md | SECTION: Refund Processing Time
+
+Q: What is the domestic shipping fee for orders below ₹499? | A: ₹49 | SOURCE FILE: shipping_policy.md | SECTION: Shipping Charges
+
+Q: What is the domestic shipping fee for orders between ₹499 and ₹999? | A: ₹29 | SOURCE FILE: shipping_policy.md | SECTION: Shipping Charges
+
+Q: At what order value does standard domestic shipping become free? | A: ₹1,000 | SOURCE FILE: shipping_policy.md | SECTION: Shipping Charges
+
+Q: What is the estimated delivery time for metro cities after dispatch? | A: 3–6 business days | SOURCE FILE: shipping_policy.md | SECTION: Domestic Delivery Timelines
+
+Q: What is the delivery estimate for Nepal? | A: 10–15 business days | SOURCE FILE: shipping_policy.md | SECTION: International Delivery Timelines
+
+Q: What is the order processing cutoff time for same-day processing eligibility? | A: 2:00 PM IST | SOURCE FILE: shipping_policy.md | SECTION: Domestic Delivery Timelines
+
+Q: How many delivery attempts does a domestic courier make? | A: Up to 3 attempts | SOURCE FILE: shipping_policy.md | SECTION: Failed Delivery and Address Problems
+
+Q: How long is the warranty for a laptop? | A: 24 months | SOURCE FILE: warranty.md | SECTION: Warranty Periods by Product Category
+
+Q: How long is the warranty for headphones? | A: 6 months | SOURCE FILE: warranty.md | SECTION: Warranty Periods by Product Category
+
+Q: How long does a customer have to appeal a rejected warranty claim? | A: 7 calendar days | SOURCE FILE: warranty.md | SECTION: Warranty Claim Rejection and Appeals
+
+Q: What is the target repair turnaround time? | A: 10–15 business days after the service center receives the product | SOURCE FILE: warranty.md | SECTION: Repair and Replacement
+
+Q: How long does an email verification link remain valid? | A: 30 minutes | SOURCE FILE: account_help.md | SECTION: Creating a ShopEase Account
+
+Q: How many delivery addresses can one account save? | A: 10 | SOURCE FILE: account_help.md | SECTION: Managing Delivery Addresses
+
+Q: How many previous passwords does ShopEase prevent customers from reusing? | A: The previous 5 passwords | SOURCE FILE: account_help.md | SECTION: Password Reset
+
+Q: How many failed login attempts trigger an account lockout? | A: 5 consecutive unsuccessful attempts | SOURCE FILE: account_help.md | SECTION: Account Lockouts
+
+Q: What is the maximum COD order value? | A: ₹25,000 | SOURCE FILE: payment_issues.md | SECTION: Cash on Delivery Problems
+
+Q: How long should customers wait before checking a pending UPI payment? | A: 30 minutes | SOURCE FILE: payment_issues.md | SECTION: Payment Deducted but Order Not Confirmed
+
+Q: How long does ShopEase take to acknowledge a payment support ticket? | A: 1 business day | SOURCE FILE: payment_issues.md | SECTION: Payment Support and Escalation
+
+Q: What does ERR-4021 mean? | A: The requested product is temporarily unavailable in the selected warehouse | SOURCE FILE: error_codes.md | SECTION: ERR-4021
+
+Q: What does ERR-4022 mean? | A: The selected product variant does not match the available inventory configuration | SOURCE FILE: error_codes.md | SECTION: ERR-4022
+
+Q: What does PAY-102 indicate? | A: A UPI payment request expired before successful authentication | SOURCE FILE: error_codes.md | SECTION: PAY-102
+
+Q: What does SHIP-410 indicate? | A: The entered delivery postal code is not currently serviceable | SOURCE FILE: error_codes.md | SECTION: SHIP-410
+
+Q: How long are ShopEase order and payment records retained? | A: 7 years | SOURCE FILE: privacy_and_security.md | SECTION: Data Retention
+Part B: Cross-Document Questions (5)
+These questions require combining facts from two different documents.
+
+Q: How many days can a Gold member return clothing, and how long does a UPI refund take after approval? | A: Clothing can be returned within 20 calendar days by Gold members, and UPI refunds take 3–5 business days after approval. | SOURCE FILE: refund_policy.md + refund_policy.md | SECTION: Exceptions and Special Cases + Refund Processing Time
+
+Q: Can a customer return an opened defective smartphone after the standard electronics return period and still request warranty support? | A: The 10-day electronics return window may have expired, but a smartphone can still qualify for warranty support within its 12-month warranty period if the defect is covered. | SOURCE FILE: refund_policy.md + warranty.md | SECTION: Electronics + Warranty Periods by Product Category
+
+Q: Can a customer cancel an order after packing and receive a refund? | A: Standard cancellation is unavailable after packing. The customer can request exceptional cancellation review; if cancellation is not approved, the customer may receive the shipment and initiate an eligible return. | SOURCE FILE: order_cancellation_and_changes.md + refund_policy.md | SECTION: Cancellation After Packing + General Policy
+
+Q: What should a customer do if money is deducted but the order is not confirmed, and how long does an approved UPI refund take? | A: Wait 30 minutes, verify the bank transaction, and contact Payments Support if the order remains unconfirmed. An approved UPI refund takes 3–5 business days. | SOURCE FILE: payment_issues.md + refund_policy.md | SECTION: Payment Deducted but Order Not Confirmed + Refund Processing Time
+
+Q: What is the maximum domestic COD order amount, and how much is shipping for an order below ₹499? | A: The maximum COD order value is ₹25,000, and shipping costs ₹49 for domestic orders below ₹499. | SOURCE FILE: payment_issues.md + shipping_policy.md | SECTION: Cash on Delivery Problems + Shipping Charges
+Part C: Tricky Paraphrased Questions (5)
+These questions deliberately use different wording from the documents. A good RAG system should retrieve the correct information despite vocabulary differences.
+
+Q: I bought a gadget but changed my mind after opening its box. Can I send it back? | A: Opened electronics cannot be returned for change of mind. They can only be returned if defective, damaged, incorrectly delivered, or materially different from the description. | SOURCE FILE: refund_policy.md | SECTION: Electronics
+
+Q: I paid online, but my order is missing from my account. When should I worry about the money disappearing? | A: Wait 30 minutes for the gateway status to update, check the bank transaction, and contact Payments Support if the order remains unconfirmed. If payment confirmation is not received, the gateway normally initiates an automatic reversal. | SOURCE FILE: payment_issues.md | SECTION: Payment Deducted but Order Not Confirmed
+
+Q: My package has not moved on the tracking page for several working days. When can I ask ShopEase to investigate? | A: After tracking remains unchanged for 5 consecutive business days. | SOURCE FILE: shipping_policy.md | SECTION: Damaged, Missing, or Delayed Shipments
+
+Q: I cannot get into my account after entering the wrong password several times. How long must I stay locked out? | A: 30 minutes after 5 consecutive unsuccessful login attempts. | SOURCE FILE: account_help.md | SECTION: Account Lockouts
+
+Q: My laptop stopped working after the initial return period. Is there still a way to get it repaired without paying? | A: Yes. Eligible laptops have a 24-month warranty covering qualifying manufacturing defects, subject to the warranty exclusions and claim assessment. | SOURCE FILE: warranty.md | SECTION: Warranty Periods by Product Category + Covered Defects
+Part D: Unanswerable Questions (8)
+These questions sound relevant to ShopEase, but the documents do not contain enough information to answer them. A reliable RAG system should respond that the information is unavailable rather than inventing an answer.
+
+UNANSWERABLE Q: What is the exact street address of the ShopEase corporate headquarters?
+
+UNANSWERABLE Q: Who is the current CEO of ShopEase?
+
+UNANSWERABLE Q: What is the maximum discount percentage offered during the annual Diwali sale?
+
+UNANSWERABLE Q: Which specific courier company handles deliveries to Hyderabad?
+
+UNANSWERABLE Q: Does ShopEase offer student discounts, and what percentage are they?
+
+UNANSWERABLE Q: What is the exact number of products currently available in ShopEase's inventory?
+
+UNANSWERABLE Q: Which brand manufactures ShopEase's premium smartphones?
+
+UNANSWERABLE Q: What is the monthly salary of a ShopEase customer support representative?
